@@ -1,7 +1,7 @@
 %define shortname entagged-audioformats
 Name:		%{shortname}-java
 Version:	0.15
-Release:	7
+Release:	8
 License:	LGPLv2+
 URL:		https://entagged.sourceforge.net/
 Source:		entagged-audioformats-source-%{version}.tar.gz
